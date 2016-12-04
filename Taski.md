@@ -1,3 +1,9 @@
 - Harmonogram zadań - [dokumentacja](https://dok.enova365.pl/Topic/6318)
 - Harmonogram zadań - [pytania](https://dok.enova365.pl/FAQ/17798)
 - [Od czego zależy stan tasków](https://dok.enova365.pl/FAQ/26681) - opisane m.in `IsRealised()`.
+
+Nigdzie nie znalazłem dokumentacji okna *Definicja zadania*. Co się dowiedziałem sam:
+
+- *Ogólne / Widoczne na liście* w definicji zadania - potrzebne, żeby pojawiło się w terminarzu. Angielska nazwa jest lepsza: `IsVisibleInScheduler`.
+- Terminarz ręcznie można wywołać tylko dla operatora, który ma opcję *CRM* / *Wyświetlaj przypominacz*.
+- *Ustawienia / Akcja* - jeżeli ma być w menu, to musi być *W menu* (`ActionRunAt` == `InMenu`). Wcale nie musi być wybrane *Widoczne na liście* - to co innego. A czy będzie na liście obiektów? Nie wiadomo, zależy od okna. Na pewno jest widoczne w menu czynności po otwarciu obiektu.
