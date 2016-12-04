@@ -9,3 +9,17 @@ Nigdzie nie znalazłem dokumentacji okna *Definicja zadania*. Co się dowiedzia�
 - *Ustawienia / Akcja* - jeżeli ma być w menu, to musi być *W menu* (`ActionRunAt` == `InMenu`). Wcale nie musi być wybrane *Widoczne na liście* - to co innego. A czy będzie na liście obiektów? Nie wiadomo, zależy od okna. W kontrahentach, DokHandlowe, Towary - nie udało mi się. Na pewno jest widoczne w menu czynności po otwarciu obiektu.
 
 Funkcja, która jest faktycznie wywoływana to `IsVisibleInMenu(GuidedRow)`, a nie `IsVisibleInMenu()`.
+
+###Akcja wywoływana przy zapisie, typu *Action*###
+
+- *Usuń przy realizacji* - Zawsze
+- *Warunek aktywności* - True (`IsEnabled`)
+- *Algorytm* - Tak
+- *Akcja* - Automatyczna
+- *Akcja*:
+
+        public override void Action() {
+          Task.Status = TaskStatus.Realised;
+        }
+
+W oknie *Podgląd tabel / Business / Task* można sprawdzić, czy nam się taski nie odkładają. W razie czego ustawić w definicji zadania, żeby usuwał przy realizacji i ręcznie zmienić `Progress`.
