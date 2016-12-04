@@ -22,4 +22,6 @@ Funkcja, która jest faktycznie wywoływana to `IsVisibleInMenu(GuidedRow)`, a n
           Task.Status = TaskStatus.Realised;
         }
 
+- Jeżeli nie chcemy, by akcja wykonywała się automatycznie, to można usunąć jej wyzwalacz. I tak łatwo go odtworzyć.
+
 W oknie *Podgląd tabel / Business / Task* można sprawdzić, czy nam się taski nie odkładają. W razie czego ustawić w definicji zadania, żeby usuwał przy realizacji i ręcznie zmienić `Progress`.
