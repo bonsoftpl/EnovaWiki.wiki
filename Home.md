@@ -6,4 +6,5 @@
 - [[Ustawianie kolejności elementów na listach płac|kolejnosc-lista-plac]]
 
 ###Dla wdrożeniowców###
+- [[Harmonogram zadań|harmonogram-zadan]]
 - [[Taski]]
