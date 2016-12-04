@@ -1,6 +1,4 @@
-- Harmonogram zadań - [dokumentacja](https://dok.enova365.pl/Topic/6318)
-- Harmonogram zadań - [pytania](https://dok.enova365.pl/FAQ/17798)
-- [Od czego zależy stan tasków](https://dok.enova365.pl/FAQ/26681) - opisane m.in `IsRealised()`.
+[Od czego zależy stan tasków](https://dok.enova365.pl/FAQ/26681) - opisane m.in `IsRealised()`.
 
 Nigdzie nie znalazłem dokumentacji okna *Definicja zadania*. Co się dowiedziałem sam:
 
