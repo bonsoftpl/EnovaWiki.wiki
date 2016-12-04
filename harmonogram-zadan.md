@@ -3,6 +3,8 @@
 
 Instrukcje do harmonogramu zadań ciągle piszą o *Narzędzia / Opcje / Workflow*. Ciekawe, jak tam wejść, jak nie ma się licencji na Workflow? Czyli dokumentacja nie na wiele się zda. Trudno znaleźć jakieś obejście. Harmonogram automatyczny trzeba podpiąć pod jakieś zadanie, choćby fikcyjne. Więc nie wystarczy w podglądzie tabel zrobić nowy rekord `ScheduleDefinition`, bo taki obiekt nie jest podpięty pod żadne zadanie (`Host` == null).
 
-Zadanie utworzone przy użyciu menu Workflow jest zadaniem typu globalnego (na tabeli `CfgNodes`). Jeżeli ręcznie tworzymy zadanie, to jest ono typu *Przypomnienie*. Nawet jak w środku wybrać definicję zadania systemowego, to i tak nie da się wybrać akcji automatycznej. Akcja automatyczna pochodzi z definicji zadania. A gdyby tak akcję automatyczną zdefiniować w *Przypomnieniu*?
+Zadanie utworzone przy użyciu menu Workflow jest zadaniem typu globalnego (na tabeli `CfgNodes`). Jeżeli ręcznie tworzymy zadanie, to jest ono typu *Przypomnienie*. Nawet jak w środku wybrać definicję zadania systemowego, to i tak nie da się wybrać akcji automatycznej. Akcja automatyczna pochodzi z definicji zadania. A gdyby tak akcję automatyczną zdefiniować w *Przypomnieniu*? Nie da się, tego typa w ogóle nie można edytować.
+
+No to może takie obejście? **Tworzymy jakiegoś taska uruchamianego z menu**, usuwamy wyzwalacz. Odpalamy taska ręcznie spod kontrahenta, a potem zmieniamy jego definicję na automatyczny. *Task definition* jest już obezwładniony, ale spłodził dziecko - obiekt typu *Task*. A ten obiekt może mieć zdefiniowaną akcję automatyczną. To wydaje się działać.
 
 Akcję automatyczną tworzymy w *Inne metody*, z atrybutem `[AutoAction("Nazwa naszej akcji")]`. Ale to już jest napisane w standardowej dokumentacji. Pamiętajmy też zawsze o **aktywowaniu** harmonogramu.
