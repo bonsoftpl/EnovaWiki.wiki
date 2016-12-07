@@ -8,3 +8,4 @@
 ###Dla wdrożeniowców###
 - [[Harmonogram zadań|harmonogram-zadan]]
 - [[Taski]]
+- [[Uprawnienia]]
