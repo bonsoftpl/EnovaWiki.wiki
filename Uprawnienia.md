@@ -1,3 +1,3 @@
 ##Księga inwentarzowa##
 
-- Soneta.Towary.Jednostki - inaczej nie wprowadzi nowego środka
+- Soneta.Towary.Jednostki odczyt - inaczej nie wprowadzi nowego środka
