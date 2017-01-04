@@ -2,7 +2,7 @@
 
 - CRM/Urzędy skarbowe, oddziały zus
 - Business / Słownik - zapis, żeby było Dodaj do listy
-- Db.TaskLinkedObj - Zadania / Zasoby powiązane z zadaniem lub `Podmioty powiązane z zadaniami` () - bo taski blokują zapis danych
+- Db.TaskLinkedObj - Zadania / Zasoby powiązane z zadaniem lub `Podmioty powiązane z zadaniami` lub `Business / Wielowidoczność tasków` lub `Business / Wyzwalacze tasków` () - bo taski blokują zapis danych
 
 ##Księga inwentarzowa##
 
