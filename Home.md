@@ -8,5 +8,6 @@
 
 ###Dla wdrożeniowców###
 - [[Harmonogram zadań|harmonogram-zadan]]
+- [[Schematy księgowań|sch-ks]]
 - [[Taski]]
 - [[Uprawnienia]]
