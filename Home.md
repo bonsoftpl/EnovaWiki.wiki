@@ -3,6 +3,7 @@
 ###Dla użytkowników###
 
 - [[Instalacja licencji|instalacja-licencji]]
+- [[Instalacja nowej wersji raportu|instalacja-raportu-aktualizacja]]
 - [[Tworzenie nowego dodatku, jako kopia innego|nowy-dodatek]]
 - [[Ustawianie kolejności elementów na listach płac|kolejnosc-lista-plac]]
 - [[Zmiana tytułu przelewu płacowego|przelew-place-tytul]]
