@@ -6,4 +6,4 @@
 
 `Soneta.Ksiega.RozliczenieKS` to chyba rozliczenie księgowe, akurat widzę, że w jednej bazie jest pusto.
 
-`RozliczenieSP` - wygląda na faktyczne rozliczenie 2 dokumentów `Dokument` i `Zaplata`, oba typu `IRozliczalny`.
+`RozliczenieSP` - wygląda na faktyczne rozliczenie 2 dokumentów `Dokument` i `Zaplata`, oba typu `IRozliczalny`. Jak się ogląda instancje typów dla `Dokument`, to wychodzi `Soneta.Kasa.Naleznosc` i `Zobowiazanie`, czyli `Soneta.Kasa.Platnosc`.
