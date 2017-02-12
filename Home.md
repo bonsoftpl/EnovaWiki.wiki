@@ -9,6 +9,7 @@
 - [[Zmiana tytułu przelewu płacowego|przelew-place-tytul]]
 
 ###Dla wdrożeniowców###
+- [[Kasa - organizacja bazy|kasa-bazy]]
 - [[Harmonogram zadań|harmonogram-zadan]]
 - [[Schematy księgowań|sch-ks]]
 - [[Taski]]
