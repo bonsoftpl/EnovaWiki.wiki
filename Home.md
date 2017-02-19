@@ -12,5 +12,6 @@
 - [[Kasa - organizacja bazy|kasa-bazy]]
 - [[Harmonogram zadań|harmonogram-zadan]]
 - [[Schematy księgowań|sch-ks]]
+- [[Sesja]]
 - [[Taski]]
 - [[Uprawnienia]]
