@@ -11,6 +11,7 @@
 ###Dla wdrożeniowców###
 - [[Kasa - organizacja bazy|kasa-bazy]]
 - [[Harmonogram zadań|harmonogram-zadan]]
+- [[Podzielniki kosztów|podzielniki]]
 - [[Schematy księgowań|sch-ks]]
 - [[Sesja]]
 - [[Taski]]
