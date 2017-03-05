@@ -1,8 +1,8 @@
 Weryfikatory umożliwiają sprawdzanie poprawności danych w stylu enovy. Zalety w porównaniu do rzucania `Exception`:
 
-- dają użytkownikowi szansę poprawy danych
-- uruchamiają się przy zapisie sesji
-- można ustawić, żeby tylko ostrzegały
+- Uruchamiają się później niż algorytm set danej cechy. Na etapie `set` czasem nie wszystko ma stabilną wartość i jest za wcześnie by sprawdzać poprawność powiązanych danych.
+- Uruchamiają się przy zapisie sesji.
+- Można ustawić, żeby tylko ostrzegały.
 
 Zasady użycia:
 
