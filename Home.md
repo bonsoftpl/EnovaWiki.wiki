@@ -15,3 +15,4 @@
 - [[Sesja]]
 - [[Taski]]
 - [[Uprawnienia]]
+- [[Weryfikatory]]
