@@ -6,6 +6,7 @@
 - [[Instalacja nowej wersji raportu|instalacja-raportu-aktualizacja]]
 - [[Tworzenie nowego dodatku, jako kopia innego|nowy-dodatek]]
 - [[Ustawianie kolejności elementów na listach płac|kolejnosc-lista-plac]]
+- [[Pracownicy - wyszukanie zwolnionych|pracownicy-filtr-zwolnieni]]
 - [[Zmiana tytułu przelewu płacowego|przelew-place-tytul]]
 
 ###Dla wdrożeniowców###
