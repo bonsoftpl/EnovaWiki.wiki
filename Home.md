@@ -1,6 +1,6 @@
 ## enova365 Kadry i Płace ##
 
-###Dla użytkowników###
+### Dla użytkowników ###
 
 - [[Instalacja licencji|instalacja-licencji]]
 - [[Instalacja nowej wersji raportu|instalacja-raportu-aktualizacja]]
@@ -9,7 +9,7 @@
 - [[Pracownicy - wyszukanie zwolnionych|pracownicy-filtr-zwolnieni]]
 - [[Zmiana tytułu przelewu płacowego|przelew-place-tytul]]
 
-###Dla wdrożeniowców###
+### Dla wdrożeniowców ###
 - [[Kasa - organizacja bazy|kasa-bazy]]
 - [[Harmonogram zadań|harmonogram-zadan]]
 - [[Podzielniki kosztów|podzielniki]]
