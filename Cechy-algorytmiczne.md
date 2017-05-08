@@ -1,4 +1,4 @@
-#Płace#
+# Płace #
 
 ## Wyplaty - Suma dodatków oprócz ocechowanych ##
 
@@ -12,3 +12,22 @@
         return new Currency(wart, Row.Wartosc.Symbol);
       }
     }
+
+## Pobranie daty bieżącego okresu via Reflection ##
+
+Nie pobieramy typu `Soneta.Kadry.Forms.KadryPracownicyViewInfo+PrParams` sposobem normalnym, bezpośrednio, bo to jest typ klasy `Forms`. Do tych klas nie należy się odwoływać w cechach, bo zepsuje to np. serwer enova, ten od enovy multi.
+
+Poniższa konstrukcja przydaje się w cechach algorytmicznych z argumentami, które mogą pobierać dowolne argumenty z kontekstu. W tym przypadku pobieramy argument `Context ctx`.
+
+    FromTo okr = FromTo.Empty;
+    ctx.GetTypes().ToList().ForEach(t => {
+      //new Log("bonsoft").WriteLine("typ: " + t.ToString());
+      if (t.ToString().Equals("Soneta.Kadry.Forms.KadryPracownicyViewInfo+PrParams")) {
+        Object oPars = ctx[t];
+        var prop = oPars.GetType().GetProperty("Okres");
+        if (prop != null)
+          okr = (FromTo)prop.GetValue(oPars);
+      }  
+    });
+    if (okr.IsNull)
+      return "Brak okresu.";
