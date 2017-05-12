@@ -1,0 +1,18 @@
+Podzielniki kosztów wymagają oprogramowania _Schematu podzielnika_. Najprościej skopiować to z gotowców enovy: https://dok.enova365.pl/Partners/17942
+
+Trzeba uważać na nazwy podzielników, bo one są w tych przykładach zapisane na stałe.
+
+Dzisiaj z powodzeniem zrobiłem podzielniki w taki sposób:
+
+1. Opcje / Podzielniki / Definicje podzielników. Nowy podzielnik, tabela ElemSlownikow. Generuj kod ograniczający listę (by wybrać jeden słownik). Zazwyczaj robi się podzielniki z wybieraniem elementow tabeli CentrumKosztow, wtedy ten krok nie jest potrzebny.
+# Schematy podziałowe / Nowy. Tabela DokEwidencja.
+# Na zakładce Kalkulator schematu wybieramy widocznść DokEwidencji i wpisujemy `return DokEwidencji.Dokument is Amortyzacja`. Wychodzi coś takiego:
+    public static class Schemat_mój {
+    public static bool IsVisible(
+      DokEwidencji DokEwidencji, 
+      IParentZrodlaOpisuAnalitycznego Parent
+    ) {
+      return DokEwidencji.Dokument is Amortyzacja;
+    }
+    }
+# Nowy (Element schematu podziałowego). Klikamy Algorytm. Resztę już ustawia się kodem.
