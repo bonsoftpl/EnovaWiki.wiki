@@ -31,3 +31,15 @@ Poniższa konstrukcja przydaje się w cechach algorytmicznych z argumentami, kt�
     });
     if (okr.IsNull)
       return "Brak okresu.";
+
+# Środki Trwałe (Księga Inwentarzowa) #
+
+## Pobranie pierwszego środka dla dokumentu ##
+
+    get {
+      var v = Row.Pozycje.CreateView();
+      v.Condition = new FieldCondition.Null("SrodekTrwaly", false);
+      v.LoadingRowsCount = 1;
+      var obr = (ObrotST)v.GetFirst();
+      return obr == null ? null : obr.SrodekTrwaly;
+    }
