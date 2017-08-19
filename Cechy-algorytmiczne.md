@@ -39,6 +39,7 @@ Poniższa konstrukcja przydaje się w cechach algorytmicznych z argumentami, kt�
     get {
       var v = Row.Pozycje.CreateView();
       v.Condition = new FieldCondition.Null("SrodekTrwaly", false);
+      v.Sort = "Lp";
       v.LoadingRowsCount = 1;
       var obr = (ObrotST)v.GetFirst();
       return obr == null ? null : obr.SrodekTrwaly;
