@@ -11,6 +11,7 @@
 - [[Zmiana tytułu przelewu płacowego|przelew-place-tytul]]
 
 ### Dla wdrożeniowców ###
+- [[Cechy algorytmiczne]]
 - [[Kasa - organizacja bazy|kasa-bazy]]
 - [[Harmonogram zadań|harmonogram-zadan]]
 - [[Podzielniki kosztów|podzielniki]]
