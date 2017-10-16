@@ -2,6 +2,7 @@
 
 ### Dla użytkowników ###
 
+- [[Instalacja dodatku|instalacja-dodatku]]
 - [[Instalacja licencji|instalacja-licencji]]
 - [[Instalacja nowej wersji raportu|instalacja-raportu-aktualizacja]]
 - [[PIT-8AR Należności osób zagranicznych, wymienione w art. 29 ustawy|pit8ar-nal-zagr]]
