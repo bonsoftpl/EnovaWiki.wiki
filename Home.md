@@ -9,6 +9,7 @@
 - [[PIT-8AR Należności osób zagranicznych, wymienione w art. 29 ustawy|pit8ar-nal-zagr]]
 - [[Tworzenie nowego dodatku, jako kopia innego|nowy-dodatek]]
 - [[Ustawianie kolejności elementów na listach płac|kolejnosc-lista-plac]]
+- [[Utworzenie cechy słownikowej|cecha-slownikowa]]
 - [[Pracownicy - wyszukanie zwolnionych|pracownicy-filtr-zwolnieni]]
 - [[Zmiana tytułu przelewu płacowego|przelew-place-tytul]]
 
