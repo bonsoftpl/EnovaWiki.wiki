@@ -1,3 +1,5 @@
+# Tworzenie cechy słownikowej
+
 1. Narzędzia, Opcje.
 1. Systemowe, Definicje cech.
 1. Tabela bazy danych: Pracownicy (dla przykładu).
